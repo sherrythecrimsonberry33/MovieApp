@@ -1,18 +1,20 @@
-## Getting Started
+# MovieReservationApp
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+This folder contains the source code, libraries and assets of the AcmePlex Movie Theatre Ticket Reservation System. Setup, build and deployment instructions are in the [root README](../README.md).
 
-## Folder Structure
+| Folder | Contents |
+|---|---|
+| `src/frontend` | JavaFX customer views and the Swing admin panel |
+| `src/backend/Entity` | Domain entities, payment validation, member login |
+| `src/backend/Entity/receipt` | Receipt generation and email delivery |
+| `src/backend/actors` | `User` hierarchy, `AdminStaff`, simulated `Bank` |
+| `src/backend/database` | `DatabaseConnection` and DAO classes |
+| `tests` | JUnit tests |
+| `lib` | Third-party JARs and the Windows JavaFX SDK 13 |
+| `assets` | Logos, placeholder poster and screenshots |
+| `bin` | Compiled classes produced by VS Code |
 
-The workspace contains two folders by default, where:
+Entry points:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- `frontend.MainEntryView`: customer client
+- `frontend.AdminView`: administration panel

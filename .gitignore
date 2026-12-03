@@ -1,0 +1,15 @@
+# Build output (scripts/build.ps1, scripts/build.sh)
+out/
+dist/
+
+# Local JavaFX SDK for macOS / Linux (download separately, see README)
+MovieReservationApp/lib/javafx-sdk-22/
+
+# IDE / OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
